@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin - Second Chance Thrift</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Second Chance Thrift</a>
+    <a href="/admin.html">Admin</a>
+  </header>
+
+  <main>
+    <!-- login screen -->
+    <div id="login" style="max-width: 360px; margin: 60px auto;">
+      <h1>Admin login</h1>
+      <form id="login-form" style="margin-top: 16px;">
+        <label for="password">Password</label>
+        <input id="password" type="password" required />
+        <button type="submit" class="btn" style="width: 100%;">Log in</button>
+      </form>
+      <div id="login-msg"></div>
+    </div>
+
+    <!-- admin panel (shown after login) -->
+    <div id="panel" hidden>
+      <h1>Admin panel</h1>
+      <button id="logout-btn" class="btn btn-outline" style="float: right;">Log out</button>
+
+      <h2 style="margin-top: 24px;" id="form-title">Add new item</h2>
+      <form id="item-form" style="max-width: 480px;">
+        <input type="hidden" id="edit-id" value="" />
+        <label for="f-name">Name *</label>
+        <input id="f-name" required />
+        <label for="f-price">Price (PKR) *</label>
+        <input id="f-price" type="number" min="1" required />
+        <label for="f-size">Size</label>
+        <input id="f-size" placeholder="M, 32, One Size..." />
+        <label for="f-condition">Condition</label>
+        <select id="f-condition">
+          <option>Like New</option>
+          <option>Good</option>
+          <option>Fair</option>
+        </select>
+        <label for="f-category">Category</label>
+        <select id="f-category">
+          <option>Jeans</option>
+          <option>Jackets</option>
+          <option>Shoes</option>
+          <option>Dresses</option>
+          <option>Bags</option>
+          <option>Sweaters</option>
+          <option>Other</option>
+        </select>
+        <label for="f-image">Image URL *</label>
+        <input id="f-image" type="url" required placeholder="https://..." />
+        <label for="f-desc">Description</label>
+        <textarea id="f-desc" rows="3"></textarea>
+        <button type="submit" class="btn" id="save-btn">Save item</button>
+        <button type="button" id="cancel-edit" class="btn btn-outline" hidden>Cancel edit</button>
+      </form>
+
+      <h2 style="margin-top: 32px;">Items</h2>
+      <div id="products-list"></div>
+
+      <h2 style="margin-top: 32px;">Orders</h2>
+      <div id="orders-list"></div>
+    </div>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

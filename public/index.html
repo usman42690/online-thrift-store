@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Second Chance Thrift</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Second Chance Thrift</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+  </header>
+  <main>
+    <h1>Shop pre-loved items</h1>
+    <p style="color: var(--grey); margin: 6px 0 16px;">
+      Every item is one of a kind — once it's sold, it's gone.
+    </p>
+
+    <!-- search + filters -->
+    <div id="filters" style="display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 8px; margin-bottom: 18px;">
+      <input type="search" id="q" placeholder="Search items..." />
+      <select id="category"><option value="">All categories</option></select>
+      <select id="size"><option value="">All sizes</option></select>
+      <select id="condition"><option value="">All conditions</option></select>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <p id="empty" class="empty" hidden>No items match your search.</p>
+  </main>
+
+  <script src="/shop.js"></script>
+</body>
+</html>

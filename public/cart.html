@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart - Second Chance Thrift</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">Second Chance Thrift</a>
+    <a href="/cart.html">Cart (<span id="cart-count">0</span>)</a>
+  </header>
+  <main>
+    <h1>Your cart</h1>
+    <div id="cart-items" style="margin: 16px 0;"></div>
+    <div id="checkout-section" hidden>
+      <h2>Checkout</h2>
+      <p style="color: var(--grey); margin-bottom: 12px;">Pay with cash when your parcel arrives (Cash on Delivery).</p>
+      <form id="checkout-form" style="max-width: 420px;">
+        <label for="name">Full name</label>
+        <input id="name" required />
+        <label for="phone">Phone number</label>
+        <input id="phone" type="tel" required placeholder="03xx-xxxxxxx" />
+        <label for="address">Delivery address</label>
+        <textarea id="address" rows="3" required></textarea>
+        <button type="submit" class="btn" style="width: 100%;">Place order (Cash on Delivery)</button>
+      </form>
+    </div>
+    <div id="result"></div>
+  </main>
+  <script src="/cart.js"></script>
+</body>
+</html>
